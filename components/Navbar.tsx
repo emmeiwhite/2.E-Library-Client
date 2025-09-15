@@ -12,10 +12,12 @@ function Navbar() {
 
         {/* Signup & Login buttons */}
         <div className="space-x-5">
-          <button className="px-4 py-1 rounded-sm bg-transparent border-amber-700 border-1">
+          <button className="px-4 py-1 rounded-sm bg-transparent border-primary-500 border-1 cursor-pointer transition-colors duration-300 hover:bg-primary-500/30">
             Sign up
           </button>
-          <button className="px-4 py-1 rounded-sm bg-amber-700 text-white">Login</button>
+          <button className="px-4 py-1 rounded-sm bg-primary-500 text-white cursor-pointer transition-colors duration-300 hover:bg-primary-600">
+            Login
+          </button>
         </div>
       </nav>
     </header>
