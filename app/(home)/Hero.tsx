@@ -5,7 +5,7 @@ function Hero() {
       {/* Left Side - Text */}
       <div className="md:col-span-3 text-white">
         <h1 className="text-2xl sm:text-4xl font-bold leading-tight">
-          Discover, Read, and Share Your Favorite Books 📚
+          Discover, Read, and Share Your Favorite Books
         </h1>
       </div>
 
