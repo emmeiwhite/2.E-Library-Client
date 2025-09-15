@@ -1,5 +1,5 @@
 import BookList from '@/components/BookList'
-import Hero from '@/app/(home)/Hero'
+import Hero from '@/app/(home)/components/Hero'
 
 export default function Home() {
   return (
